@@ -17,6 +17,7 @@ export interface Object {
     position: Position;
     inputs: Input[];
     values: Value[];
+    properties: {[key: string]: string};
 }
 
 export interface ObjectContainer {

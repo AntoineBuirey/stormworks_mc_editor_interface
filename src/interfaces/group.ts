@@ -5,7 +5,7 @@ import { ComponentBridgeStates } from "./component_bridge_states";
 
 export interface Data {
     type: "740638250";
-    // <inpusts/>
+    // <inputs/>
     // </outputs/>
 }
 
